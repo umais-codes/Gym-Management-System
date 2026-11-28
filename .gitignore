@@ -1,0 +1,24 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Build & packaging artifacts
+build/
+dist/
+
+# Test & environment artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Local runtime data (created on first run; never commit member data)
+gym.db
+*.db.backup-v*
+logs/
+receipts/
+backups/
